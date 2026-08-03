@@ -38,7 +38,7 @@ function changeYourBest() {
   + "Change Your Best,\n"
   + "Coach Winslow";
 
-    var testEmails = ["mike@coachwinslow.com", "mwinslow21@icloud.com", "winsolutions21@outlook.com", "Jeff@richiecontartesi.com"];
+    var testEmails = ["example1@email.com"];
 
   sendToSlack(props.getProperty("NEXTPLAY_SLACK_WEBHOOK"), message);
   sendToDiscord(props.getProperty("NEXTPLAY_DISCORD_WEBHOOK"), message);
@@ -93,7 +93,7 @@ function academicReminders() {
   + "<p>🎯 SLANT in all of your meetings and classes. Discipline in the classroom is the same principle that wins on the field.</p>"
   + "<p>Change Your Best,<br>Coach Winslow</p>";
 
-  var recipientEmails = ["mike@coachwinslow.com", "mwinslow21@icloud.com", "winsolutions21@outlook.com", "Jeff@richiecontartesi.com"];
+  var recipientEmails = ["example1@email.com"];
 
   sendToSlack(props.getProperty("NEXTPLAY_SLACK_WEBHOOK"), slackMessage);
   sendToDiscord(props.getProperty("NEXTPLAY_DISCORD_WEBHOOK"), discordMessage);
@@ -186,7 +186,7 @@ function ncaaNews() {
   + "<p>Aug 1-31: DEAD PERIOD. No in-person contact.<br>Sept 1 - Nov 30: QUIET PERIOD with 33 evaluation days.<br>Dead does not mean dark. Calls, texts, email stay legal.<br>Confirm 2026-27 dates on ncaa.org before showing families.</p>"
   + "<p>Change Your Best,<br>Coach Winslow 🏈☁️</p>";
 
-  var recipientEmails = ["mike@coachwinslow.com", "mwinslow21@icloud.com", "winsolutions21@outlook.com", "Jeff@richiecontartesi.com"];
+  var recipientEmails = ["example1@email.com"];
 
   sendToSlack(props.getProperty("NEXTPLAY_SLACK_WEBHOOK"), slackMessage);
   sendToDiscord(props.getProperty("NEXTPLAY_DISCORD_WEBHOOK"), discordMessage);
